@@ -91,6 +91,8 @@ schedule:
             color: b-decor
             bullets:
               - Bring Entryway Pillayar — Janani & Srilaxmi to decorate.
+              - Photobooth Deco Coordination.
+              - Rent white 10x12 photo backdrop.
 
       karthik: # Karthik & Janani
         blocks:
@@ -399,7 +401,9 @@ action_items:
             - status: null
               item: Costco paper plates (1 pack / 100 plates)
             - status: null
-              item: Snacks + Oreo
+              item: Check if Oreo is already there, if not buy.
+            - status: null
+              item: Check if Classic Lays is there, if not buy.
         - status: Open
           item: '**Harbor Freight:** Buy tarp (return if unused).'
         - status: Open
@@ -418,6 +422,22 @@ action_items:
               item: Call for restaurant equipment
             - status: Open
               item: Cleaning staff — enquired and book (Francesco $20 per hour - 3ppl x 6hrs = $360)
+        - status: Open
+          item: '**Afternoon Food:**'
+          sub_items:
+            - status: null
+              item: 'Siddi Vinayakar Afternoon Lunch - Puli Sadham/Thyair Sadham (instead of curd rice?) - 2 Trays. + Mixture $560'
+            - status: null
+              item: Pickle for curd Rice (2 bottles)
+        - status: Open
+          item: '**ICC:**'
+          sub_items:
+            - status: null
+              item: Make 12/01 advance payment
+            - status: null
+              item: Discuss Table Arrangement (Diagrams -Aswin)
+            - status: null
+              item: ICC Table cloth for 20 tables - let know.
 
     - title: Do Not Forget to Bring
       items:

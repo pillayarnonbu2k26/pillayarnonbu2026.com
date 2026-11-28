@@ -156,7 +156,8 @@ def build() -> None:
         sections = action_items.get(fid, [])
         sec_parts = []
         for sec in sections:
-            sec_parts.append(f"        <h3>{html.escape(sec['title'])}</h3>")
+            cls = ' class="bring-section"' if sec["title"].strip().lower() == "do not forget to bring" else ""
+            sec_parts.append(f"        <h3{cls}>{html.escape(sec['title'])}</h3>")
             sec_parts.append(render_items(sec.get("items", []), indent=8))
         inner = "\n".join(sec_parts)
         pg_lines.append(f'      <div class="pre-col {bg_cls}" data-family="{fid}">\n{inner}\n      </div>')
