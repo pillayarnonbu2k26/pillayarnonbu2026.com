@@ -401,6 +401,10 @@ action_items:
             - status: null
               item: Costco paper plates (1 pack / 100 plates)
             - status: null
+              item: Spoons (2,000)
+            - status: null
+              item: Yellow cloth
+            - status: null
               item: Check if Oreo is already there, if not buy.
             - status: null
               item: Check if Classic Lays is there, if not buy.
@@ -620,11 +624,9 @@ action_items:
             - status: null
               item: 'Cleaning supplies & sponge: Scrubber (10 metal + 10 sponge)'
             - status: null
-              item: Spoons (2,000)
+              item: Lysol
             - status: null
-              item: Stainless Steel - Serving spoons (12)
-            - status: null
-              item: Stainless Steel - Palakaram tongs (12)
+              item: Stainless Steel - Serving spoons - Sambar (12)
             - status: null
               item: 'Aprons: 200 plastic aprons'
             - status: null
@@ -633,6 +635,8 @@ action_items:
               item: Sugar in cup (2 small packs)
             - status: null
               item: Boat cup for snacks (300)
+        - status: Open
+          item: '**Dollar Tree:** Stainless Steel - Palakaram tongs (12)'
         - status: Open
           item: '**Dollar Tree / Amazon:** Table covers: Rectangle (30).'
 
