@@ -405,6 +405,8 @@ action_items:
             - status: null
               item: Yellow cloth
             - status: null
+              item: Freezer Quart & Freezer Gallon (1 pack)
+            - status: null
               item: Check if Oreo is already there, if not buy.
             - status: null
               item: Check if Classic Lays is there, if not buy.
@@ -620,8 +622,6 @@ action_items:
           item: '**Amazon:**'
           sub_items:
             - status: null
-              item: All list of items as discussed on Amazon
-            - status: null
               item: 'Cleaning supplies & sponge: Scrubber (10 metal + 10 sponge)'
             - status: null
               item: Lysol
@@ -636,9 +636,14 @@ action_items:
             - status: null
               item: Boat cup for snacks (300)
         - status: Open
-          item: '**Dollar Tree:** Stainless Steel - Palakaram tongs (12)'
+          item: '**Dollar Tree:**'
+          sub_items:
+            - status: null
+              item: Stainless Steel - Palakaram tongs (12)
+            - status: null
+              item: Heat Mitten (15 pairs)
         - status: Open
-          item: '**Dollar Tree / Amazon:** Table covers: Rectangle (30).'
+          item: '**Dollar Tree / Amazon:** Table covers: Rectangle (30) + Round (30).'
 
     - title: Do Not Forget to Bring
       items:
