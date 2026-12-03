@@ -407,6 +407,8 @@ action_items:
             - status: null
               item: Freezer Quart & Freezer Gallon (1 pack)
             - status: null
+              item: Lysol wet wipes
+            - status: null
               item: Check if Oreo is already there, if not buy.
             - status: null
               item: Check if Classic Lays is there, if not buy.
@@ -624,7 +626,7 @@ action_items:
             - status: null
               item: 'Cleaning supplies & sponge: Scrubber (10 metal + 10 sponge)'
             - status: null
-              item: Lysol
+              item: Lysol spray bottle x 2
             - status: null
               item: Stainless Steel - Serving spoons - Sambar (12)
             - status: null
