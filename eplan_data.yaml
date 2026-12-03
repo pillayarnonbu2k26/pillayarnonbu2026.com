@@ -407,8 +407,6 @@ action_items:
             - status: null
               item: Freezer Quart & Freezer Gallon (1 pack)
             - status: null
-              item: Lysol wet wipes
-            - status: null
               item: Check if Oreo is already there, if not buy.
             - status: null
               item: Check if Classic Lays is there, if not buy.
@@ -568,6 +566,8 @@ action_items:
           item: Mangala items (Puri, etc. from India).
         - status: Open
           item: Poori, Vilakku, Pillayar.
+        - status: Open
+          item: Stainless Steel - Serving spoons - Sambar/Pongal (12).
 
     - title: Pre-Yelam
       items:
@@ -628,7 +628,7 @@ action_items:
             - status: null
               item: Lysol spray bottle x 2
             - status: null
-              item: Stainless Steel - Serving spoons - Sambar (12)
+              item: Lysol wet wipes (3 Pack - Walmart)
             - status: null
               item: 'Aprons: 200 plastic aprons'
             - status: null
@@ -644,8 +644,10 @@ action_items:
               item: Stainless Steel - Palakaram tongs (12)
             - status: null
               item: Heat Mitten (15 pairs)
+            - status: null
+              item: Stainless Steel - Serving spoons - Sambar/Pongal (12) - Thiru to buy from India
         - status: Open
-          item: '**Dollar Tree / Amazon:** Table covers: Rectangle (30) + Round (30).'
+          item: '**Dollar Tree / Amazon:** Table covers: Rectangle (30) + Round (30) or Roll from Amazon (Senthil Suggested).'
 
     - title: Do Not Forget to Bring
       items:
