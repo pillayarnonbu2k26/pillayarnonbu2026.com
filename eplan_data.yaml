@@ -391,25 +391,32 @@ action_items:
           item: '**IMP! - Buy & Supply or Reimburse for Small Cooking + Supply Foil Trays**'
         - status: Open
           item: Ask NSNA for Insurance.
-        - status: Open
+        - status: Done
           item: '**Costco (Dec 1–4):**'
           sub_items:
-            - status: null
+            - status: Done
               item: Aluminium trays (8 big chutney) & lids
-            - status: null
+            - status: Done
               item: Bounty rolls
-            - status: null
+            - status: Done
               item: Costco paper plates (1 pack / 100 plates)
-            - status: null
+            - status: Done
               item: Spoons (2,000)
-            - status: null
+            - status: Done
               item: Yellow cloth
-            - status: null
+            - status: Done
               item: Freezer Quart & Freezer Gallon (1 pack)
-            - status: null
+            - status: Done
               item: Check if Oreo is already there, if not buy.
-            - status: null
+            - status: Done
               item: Check if Classic Lays is there, if not buy.
+        - status: Open
+          item: '**Costco:**'
+          sub_items:
+            - status: Open
+              item: Costco Ghee
+            - status: Open
+              item: Costco Bounty
         - status: Open
           item: '**Harbor Freight:** Buy tarp (return if unused).'
         - status: Open
@@ -491,6 +498,8 @@ action_items:
               item: Discuss Table Arrangement (Diagrams -Aswin)
             - status: null
               item: ICC Table cloth for 20 tables - let know.
+        - status: Open
+          item: '**Yelai Maavu:** Create a WhatsApp group for Yelai Maavu; ask to bring at 2:30pm (Reimburse $10).'
 
     - title: Do Not Forget to Bring
       items:
@@ -520,6 +529,8 @@ action_items:
           item: Stage Pillayar idol (Veshti & Garland).
         - status: null
           item: Bring Entryway Pillayar — Janani & Srilaxmi to decorate.
+        - status: null
+          item: 3 Quart Instant Pot for Ghee.
 
   # ==================== Senthil & Abi ====================
   senthil:
@@ -533,6 +544,8 @@ action_items:
           item: Procure Raffle tickets for Yelai numbers.
         - status: Open
           item: Email Adult Bhajan PDF + Yelam Beneficiaries / Items PDF on 12/15.
+        - status: Open
+          item: Check Tent Cost for 10 x 30 price.
 
     - title: Do Not Forget to Bring
       items:
@@ -619,35 +632,39 @@ action_items:
         - status: Open
           item: '**December 17th (Costco Center):** 20 units of water 8oz ($270).'
         - status: Open
-          item: '**Amazon:**'
+          item: '**Amazon (Balance to Order):**'
+          ordered: true
           sub_items:
-            - status: null
-              item: 'Cleaning supplies & sponge: Scrubber (10 metal + 10 sponge)'
-            - status: null
-              item: Lysol spray bottle x 2
-            - status: null
-              item: Lysol wet wipes (3 Pack - Walmart)
-            - status: null
-              item: 'Aprons: 200 plastic aprons'
-            - status: null
-              item: 'Gloves: 1 pack of 200 pairs (plastic food grade)'
-            - status: null
-              item: Sugar in cup (2 small packs)
-            - status: null
+            - status: Open
               item: Boat cup for snacks (300)
-            - status: null
-              item: Hairpins for girls
-        - status: Open
-          item: '**Dollar Tree:**'
+            - status: Open
+              item: Table roll (Senthil Suggested)
+            - status: Open
+              item: 'Aprons: 200 plastic aprons'
+            - status: Open
+              item: 'Gloves: 1 pack of 200 pairs (plastic food grade)'
+        - status: Done
+          item: '**Dollar Tree (Purchased Dec 5 — Total w/ tax: $94.81):**'
+          ordered: true
           sub_items:
             - status: null
-              item: Stainless Steel - Palakaram tongs (12)
+              item: Mittens (10 pairs) — $30
             - status: null
-              item: Heat Mitten (15 pairs)
+              item: Bobby pins (500 count) — $7.50
             - status: null
-              item: Stainless Steel - Serving spoons - Sambar/Pongal (12) - Thiru to buy from India
-        - status: Open
-          item: '**Dollar Tree / Amazon:** Table covers: Rectangle (30) + Round (30) or Roll from Amazon (Senthil Suggested).'
+              item: Spray bottle (3 count) — $4.50
+            - status: null
+              item: Pongal serving spoons (6 count) — $8.50
+            - status: null
+              item: Scrubber - metal (10 count) — $4.50
+            - status: null
+              item: Soft sponge scrubber (10 count) — $7.50
+            - status: null
+              item: Tongs (12 count) — $15
+            - status: null
+              item: Heavy duty gloves (3 count) — $4.50
+            - status: null
+              item: Big size bag (1 count) — $1.50
 
     - title: Do Not Forget to Bring
       items:
