@@ -388,52 +388,22 @@ action_items:
     - title: 'Aswin & Chitra: Action Items'
       items:
         - status: Open
-          item: '**IMP! - Buy & Supply or Reimburse for Small Cooking + Supply Foil Trays**'
-        - status: Open
           item: Ask NSNA for Insurance.
+        - status: Open
+          item: '**Costco (Dec 17):** 10 units of water 8oz.'
         - status: Done
-          item: '**Costco (Dec 1–4):**'
-          sub_items:
-            - status: Done
-              item: Aluminium trays (8 big chutney) & lids
-            - status: Done
-              item: Bounty rolls
-            - status: Done
-              item: Costco paper plates (1 pack / 100 plates)
-            - status: Done
-              item: Spoons (2,000)
-            - status: Done
-              item: Yellow cloth
-            - status: Done
-              item: Freezer Quart & Freezer Gallon (1 pack)
-            - status: Done
-              item: Check if Oreo is already there, if not buy.
-            - status: Done
-              item: Check if Classic Lays is there, if not buy.
-        - status: Open
-          item: '**Costco:**'
-          sub_items:
-            - status: Open
-              item: Costco Ghee
-            - status: Open
-              item: Costco Bounty
-        - status: Open
-          item: '**Harbor Freight:** Buy tarp (return if unused).'
-        - status: Open
-          item: '**Home Depot:** Tote Boxes (5 pcs).'
-        - status: Open
           item: '**Bulk Cooking:**'
           ordered: true
           sub_items:
-            - status: null
+            - status: Done
               item: Call for 4pm chopping volunteers - previous day
-            - status: null
+            - status: Done
               item: Call for 10am chopping volunteers
-            - status: null
+            - status: Done
               item: Call for logistics volunteers
-            - status: null
+            - status: Done
               item: Call for restaurant equipment
-            - status: Open
+            - status: Done
               item: Cleaning staff — enquired and book (Francesco $20 per hour - 3ppl x 6hrs = $360)
 
     - title: Do Not Forget to Bring
@@ -451,8 +421,6 @@ action_items:
   hari:
     - title: 'Hari & Srilaxmi: Action Items'
       items:
-        - status: Open
-          item: '**IMP! - Buy & Supply or Reimburse for Small Cooking + Supply Foil Trays**'
         - status: null
           item: '**Kids Activities**'
           sub_items:
@@ -460,19 +428,6 @@ action_items:
               item: 100 painting bookmarks.
             - status: Open
               item: Coloring Pillayar picture — Meena Aachi to print.
-            - status: Open
-              item: Call for Volunteers
-              sub_items:
-                - status: null
-                  item: Anushree for help can volunteer? (Janani)
-                - status: null
-                  item: Nithya Manikaraja can volunteer? (Aswin)
-                - status: null
-                  item: Vishwa Vidhya can volunteer? (Aswin)
-                - status: null
-                  item: Sudha Vasu can volunteer? (Senthil/Abi)
-                - status: null
-                  item: Chittu Bala ? (Senthil/Abi)
         - status: null
           item: '**Bhajan**'
           sub_items:
@@ -490,16 +445,7 @@ action_items:
             - status: null
               item: Pickle for curd Rice (2 bottles)
         - status: Open
-          item: '**ICC:**'
-          sub_items:
-            - status: null
-              item: Make 12/01 advance payment
-            - status: null
-              item: Discuss Table Arrangement (Diagrams -Aswin)
-            - status: null
-              item: ICC Table cloth for 20 tables - let know.
-        - status: Open
-          item: '**Yelai Maavu:** Create a WhatsApp group for Yelai Maavu; ask to bring at 2:30pm (Reimburse $10).'
+          item: '**Yelai Maavu:** Create a WhatsApp group for Yelai Maavu; ask to bring at 2:30pm.'
 
     - title: Do Not Forget to Bring
       items:
@@ -513,13 +459,13 @@ action_items:
     - title: 'Karthik & Janani: Action Items'
       items:
         - status: Open
-          item: '**IMP! - Buy & Supply or Reimburse for Small Cooking + Supply Foil Trays**'
-        - status: Open
           item: Stage Pillayar idol (Veshti & Garland) & Flowers (Pillayar, Poojai).
         - status: Open
           item: Confirm Sigappi Narayanan to bring 100 vadai earlier for prayer.
         - status: Open
           item: 'Confirm Kids volunteer: Anushree.'
+        - status: Open
+          item: Buy Rose water & Sugar crystal.
 
     - title: Do Not Forget to Bring
       items:
@@ -537,20 +483,12 @@ action_items:
     - title: 'Senthil & Abi: Action Items'
       items:
         - status: Open
-          item: '**IMP! - Buy & Supply or Reimburse for Small Cooking + Supply Foil Trays**'
-        - status: Done
-          item: Create Evite invitations for Thirukalyanam & Pillayar Nonbu.
-        - status: Done
-          item: Procure Raffle tickets for Yelai numbers.
-        - status: Open
           item: Email Adult Bhajan PDF + Yelam Beneficiaries / Items PDF on 12/15.
-        - status: Open
-          item: Check Tent Cost for 10 x 30 price.
 
     - title: Do Not Forget to Bring
       items:
         - status: null
-          item: '**Previous Evening:** 2 full propane tanks + camping stove.'
+          item: '**Previous Evening:** 1 full propane tank.'
         - status: null
           item: Vitamix blender (Senthil has 1).
         - status: null
@@ -565,9 +503,20 @@ action_items:
     - title: 'Thiru & Unna: Action Items'
       items:
         - status: Open
-          item: '**IMP! - Buy & Supply or Reimburse for Small Cooking + Supply Foil Trays**'
-        - status: Open
           item: 'Stage Pillayar Malai: Confirmed by AL Alagu Aunty — arrange Fremont drop-off (previous evening).'
+        - status: Open
+          item: '**Costco (Round 2):**'
+          sub_items:
+            - status: Open
+              item: Costco Ghee
+            - status: Open
+              item: Costco Bounty
+            - status: Open
+              item: 10 Cases of water
+            - status: Open
+              item: 2 cases of Honest Drink
+            - status: Open
+              item: 2 cases Oreo ($8 pack)
 
     - title: 'Thiru & Unna: Bring from India'
       items:
@@ -577,8 +526,6 @@ action_items:
           item: Mangala items (Puri, etc. from India).
         - status: Open
           item: Poori, Vilakku, Pillayar.
-        - status: Open
-          item: Stainless Steel - Serving spoons - Sambar/Pongal (12).
 
     - title: Pre-Yelam
       items:
@@ -597,7 +544,7 @@ action_items:
           item: Lakshmi Palaniappan (1) Jamkalam received from Hari.
         - status: Open
           item: 'Collect: Pleasanton Arun (1 really big Jamkalam).'
-        - status: Open
+        - status: Done
           item: 'Collect: Deepa Aachi (2 big Jamkalam + Tanjore painting).'
 
     - title: Do Not Forget to Bring
@@ -615,61 +562,24 @@ action_items:
   muthu:
     - title: 'Muthu & Meena: Action Items'
       items:
-        - status: Open
+        - status: Done
           item: '**Coffee & Tea Request:**'
           sub_items:
             - status: null
-              item: 11am (70 coffee + 100 tea)
-            - status: null
-              item: 3pm (200 coffee + 400 tea)
+              item: 3pm (320 coffee + 320 tea)
         - status: Open
-          item: '**Volunteers to Bring (Pickup):**'
-          sub_items:
-            - status: null
-              item: 11am — Find volunteer.
-            - status: null
-              item: 3pm — Senthamarai Kannan / Chokalingam.
+          item: Silver Sangu & Sandhanam.
         - status: Open
-          item: '**December 17th (Costco Center):** 20 units of water 8oz ($270).'
+          item: Call and invite 5 people for initial Yelai edhudhuthal.
         - status: Open
-          item: '**Amazon (Balance to Order):**'
-          ordered: true
-          sub_items:
-            - status: Open
-              item: Boat cup for snacks (300)
-            - status: Open
-              item: Table roll (Senthil Suggested)
-            - status: Open
-              item: 'Aprons: 200 plastic aprons'
-            - status: Open
-              item: 'Gloves: 1 pack of 200 pairs (plastic food grade)'
-        - status: Done
-          item: '**Dollar Tree (Purchased Dec 5 — Total w/ tax: $94.81):**'
-          ordered: true
-          sub_items:
-            - status: null
-              item: Mittens (10 pairs) — $30
-            - status: null
-              item: Bobby pins (500 count) — $7.50
-            - status: null
-              item: Spray bottle (3 count) — $4.50
-            - status: null
-              item: Pongal serving spoons (6 count) — $8.50
-            - status: null
-              item: Scrubber - metal (10 count) — $4.50
-            - status: null
-              item: Soft sponge scrubber (10 count) — $7.50
-            - status: null
-              item: Tongs (12 count) — $15
-            - status: null
-              item: Heavy duty gloves (3 count) — $4.50
-            - status: null
-              item: Big size bag (1 count) — $1.50
+          item: Look for photographer volunteers.
 
     - title: Do Not Forget to Bring
       items:
         - status: null
           item: Bring Entryway Pillayar — Janani & Srilaxmi to decorate.
+        - status: null
+          item: Silver Sangu & Sandhanam.
 
   # ==================== Aachis ====================
   aachis:
